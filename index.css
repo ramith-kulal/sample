@@ -1,0 +1,193 @@
+/* .page {
+  width: 100vw;
+  height: 100vh;
+  background: black;
+  position: relative; 
+}
+
+#box {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: red;
+  width: 200px;
+  height: 200px;
+  animation: nosignal 5s linear infinite alternate;
+}
+
+#box2 {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  background: blue;
+  width: 200px;
+  height: 200px;
+  animation: nosignal1 5s linear infinite alternate;
+}
+
+@keyframes nosignal {
+  from {
+    top: 0;
+    left: 0;
+  }
+  to {
+    top: 400px;
+    left: 36vh;
+  }
+}
+
+@keyframes nosignal1 {
+  from {
+    bottom: 0;
+    right: 0;
+  }
+  to {
+    bottom: 400px;
+    right: 70vw;
+  }
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+} */
+
+*{
+  margin: 0;
+  padding: 0;
+  block-size: border-size;
+}
+body{
+  width: 100vw;
+  height: 100vh;
+}
+.page{
+    width: 100vw;
+  height: 100vh;
+  background-color: blanchedalmond;
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  grid-template-rows: repeat(4,1fr);
+  gap: 1px;
+}
+
+
+#box1{
+  grid-column-start: 1;
+  grid-column-end: 4;
+  background: linear-gradient(to bottom, rgb(13, 4, 4), rgb(11, 11, 93), rgb(17, 6, 54));
+  color: white;
+  font-weight: 600;
+  font-size: xx-large;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#box6 {
+  grid-column-start: 1;
+  grid-column-end: 4;
+   background: linear-gradient(to top, rgb(42, 13, 13), rgb(5, 5, 80), rgb(13, 16, 13));
+   color: white;
+   font-size: xx-large;
+     display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#box2 {
+  grid-row-start: 2;
+  grid-row-end: 4;
+  background : radial-gradient(rgb(6, 4, 68),rgb(9, 12, 100), rgb(3, 3, 20));
+  display: flex;
+  color: white;
+  align-items: center;
+  justify-content: center;
+  font-size: xx-large;
+}
+#box2 {
+  grid-row-start: 2;
+  grid-row-end: 4;
+   background : radial-gradient(rgb(6, 4, 68),rgb(9, 12, 100), rgb(3, 3, 20));
+}
+#box3 {
+  grid-column-start: 2;
+  grid-column-end: 4;
+   background : radial-gradient(circle,rgb(6, 4, 68),rgb(9, 12, 100), rgb(3, 3, 20));
+  display: flex;
+  color: white;
+  align-items: center;
+  justify-content: center;
+  font-size: xx-large;
+  }
+#box4{
+   background : radial-gradient(circle,rgb(6, 4, 68),rgb(9, 12, 100), rgb(3, 3, 20));
+  display: flex;
+  color: white;
+  align-items: center;
+  justify-content: center;
+  font-size: xx-large;
+
+}
+#box5{
+  background: conic-gradient(blue , blue , black , black , rgb(8, 8, 45) , rgba(7, 9, 29, 0.989) , rgb(10, 10, 70) , rgb(9, 9, 200));
+  display: flex;
+  color: white;
+  align-items: center;
+  justify-content: center;
+  font-size: xx-large;
+  
+} 
+
+
+
+
+/* .box{
+  background-color: rgb(30, 121, 232);
+  border: 2px;
+  height: 100vh;
+  width:100vw;
+  border-color: black;
+  border-style: solid;
+  display: flex;
+  align-items: center;
+ 
+
+} */
+/* .box1{
+  background-color: red;
+  height: 200px;
+  width: 200px;
+  margin: 10px;
+} */
+
+/* @media (max-width: 500px) {
+  .box {
+
+flex-direction: column;
+  }
+} */
+/* 
+
+@media (min-width:500px) {
+  .box {
+    background: #10b210;
+  }
+} */
+/*   
+@media (max-width:300px), (min-width:500px) {
+  .box {
+    background: #b8d308;
+  }
+   
+} */
+
+
+.box1 {
+  background-color: rgb(224, 227, 15);
+  height: 500px;
+  width: 200px;
+  margin: 10px;
+  overflow: visible;
+}
+
+

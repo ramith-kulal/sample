@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      @keyframes imageani {
+        from {
+        left: 0px;
+          top: 0px;
+        }
+        to {
+          left: 500px;
+          top: 0px;
+        }
+      }
+      #image1 {
+        animation-duration: 0.5s;
+        animation-direction: alternate;
+        animation-timing-function: ease-in;
+        animation-delay: 500ms;
+        position: relative;
+        animation-iteration-count: infinite;
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      <img src="/pubg_screentshot (3).jpg" alt="" height="200px" id="image1" />
+    </div>
+  </body>
+</html>
+<script>
+  document.getElementById("image1").onclick = function () {
+       
+     const dom = document.getElementById("image1").style.animationName = "imageani";
+      console.log(dom)
+
+  };
+</script>
+
